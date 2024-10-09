@@ -37,20 +37,25 @@
    ![image](https://github.com/user-attachments/assets/eeafb415-42e1-4414-8df8-fe6d5f718462)
 
 3. コミットが完了すると、リポジトリが最新の状態になります。
+
    ![image](https://github.com/user-attachments/assets/cda315cb-d2ca-4eea-a137-fade9ba9f8ed)
 
 4. コミット履歴は「History」タブで確認できます。
+
    ![image](https://github.com/user-attachments/assets/36115056-d2a2-4118-b9bf-6dec5844b3c8)
 
 ## Push（変更をリモートリポジトリにプッシュする）
 
 1. 変更をリモートリポジトリに反映するには、「Push origin」ボタンをクリックします。
+
    ![image](https://github.com/user-attachments/assets/1430bc5e-ebb4-4c3e-b1d7-8f28b05dca14)
 
 2. リモートリポジトリにプッシュが完了すると、プッシュした変更はGitHub上で確認できます。
+
    ![image](https://github.com/user-attachments/assets/2022876f-6950-4e45-a98d-4efd673263bc)
 
 3. リモートリポジトリの状態を確認する際は、GitHubのWebページを開きます。
+
    ![image](https://github.com/user-attachments/assets/8ced4544-3b0b-4e17-82a3-16fdf8336bab)
 
 # 参考
