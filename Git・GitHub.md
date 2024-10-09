@@ -36,6 +36,11 @@ GitHub で、リポジトリのメイン ページに移動します。
 黄色の  アイコンは、変更されたファイルを示します。
 
 緑の  アイコンは、追加されたファイルを示します。
+
+![image](https://github.com/user-attachments/assets/eec62a3b-8e2f-410e-85d6-9ef5f60af072)
+
+
+
    ![image](https://github.com/user-attachments/assets/1430bc5e-ebb4-4c3e-b1d7-8f28b05dca14)
 
 変更のリストの下のSummary（サマリー）フィールドに短く分かりやすいコミットメッセージを入力してください。 Description（説明）フィールドに、変更に関するさらに詳しい情報を追加することもできます。
