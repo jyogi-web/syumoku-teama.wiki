@@ -1,7 +1,7 @@
 
 # GitHub Desktopの説明書（仮）
 
-以下はGitHub Desktopを使った操作手順の説明です。それぞれの操作に対応した画像がありますので、手順に従いながら進めてください。
+必要そうな部分を抜き出してるだけです。わからなかったらこのなんちゃってWikiに頼らず公式のドキュメントをググって学びなさい。
 
 ## Clone（リポジトリをクローンする）
 クローンを始める前に、GitHub と GitHub Desktop にログインします。
@@ -28,34 +28,29 @@ GitHub で、リポジトリのメイン ページに移動します。
 3. 作成したブランチに切り替わった状態で作業が可能です。不要なブランチを削除したい場合は「Delete Branch」を使います。
    ![image](https://github.com/user-attachments/assets/d090fefd-b400-4790-99df-a17efbe8c996)
 
-## Add&Commit（変更を追加してコミットする）
+## Add&Commit&Push（変更をリモートリポジトリにプッシュする）
+左側のサイドバーにある [変更] タブで次の手順を実行します。
 
-1. リポジトリ内のファイルを編集した後、GitHub Desktopは自動的に変更を検出します。ステージングするファイルを選択します。
-   ![image](https://github.com/user-attachments/assets/7576b21a-73ef-422c-ae6b-279a004859d5)
+赤い  アイコンは、削除されたファイルを示します。
 
-2. 「Summary」欄に簡単な変更内容を入力し、「Commit to <branch name>」をクリックしてコミットします。
-   ![image](https://github.com/user-attachments/assets/eeafb415-42e1-4414-8df8-fe6d5f718462)
+黄色の  アイコンは、変更されたファイルを示します。
 
-3. コミットが完了すると、リポジトリが最新の状態になります。
-
-   ![image](https://github.com/user-attachments/assets/cda315cb-d2ca-4eea-a137-fade9ba9f8ed)
-
-4. コミット履歴は「History」タブで確認できます。
-
-   ![image](https://github.com/user-attachments/assets/36115056-d2a2-4118-b9bf-6dec5844b3c8)
-
-## Push（変更をリモートリポジトリにプッシュする）
-
-1. 変更をリモートリポジトリに反映するには、「Push origin」ボタンをクリックします。
-
+緑の  アイコンは、追加されたファイルを示します。
    ![image](https://github.com/user-attachments/assets/1430bc5e-ebb4-4c3e-b1d7-8f28b05dca14)
 
-2. リモートリポジトリにプッシュが完了すると、プッシュした変更はGitHub上で確認できます。
+変更のリストの下のSummary（サマリー）フィールドに短く分かりやすいコミットメッセージを入力してください。 Description（説明）フィールドに、変更に関するさらに詳しい情報を追加することもできます。
 
    ![image](https://github.com/user-attachments/assets/2022876f-6950-4e45-a98d-4efd673263bc)
 
-3. リモートリポジトリの状態を確認する際は、GitHubのWebページを開きます。
+[説明] フィールドの下にある [<ブランチ> にコミット] をクリックします。
 
+コミットしようとしているブランチが保護されている場合、Desktopは警告します。
+
+変更を移動するには、 [switch branches](https://docs.github.com/ja/desktop/making-changes-in-a-branch/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88) をクリックします。
+保護されたブランチに変更をコミットするには、 [<ブランチ名> にコミット] をクリックします。
+保護されたブランチの詳細については、「[保護されたブランチについて](https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)」を参照してください。
+
+ローカルの変更をリモート リポジトリにプッシュするには、リポジトリ バーの [Push origin] (オリジンへプッシュ) をクリックします。
    ![image](https://github.com/user-attachments/assets/8ced4544-3b0b-4e17-82a3-16fdf8336bab)
 
 # 参考
