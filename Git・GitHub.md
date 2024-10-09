@@ -1,5 +1,5 @@
 # GitHub Desktopの説明書（仮）
-#$ Clone
+# Clone
 ![image](https://github.com/user-attachments/assets/57bd668e-a11e-4ffd-a5ef-f8392a6c0071)
 
 
