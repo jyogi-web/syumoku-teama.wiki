@@ -4,19 +4,19 @@
 以下はGitHub Desktopを使った操作手順の説明です。それぞれの操作に対応した画像がありますので、手順に従いながら進めてください。
 
 ## Clone（リポジトリをクローンする）
+クローンを始める前に、GitHub と GitHub Desktop にログインします。
 
-1. GitHub Desktopを開き、右上の「Current Repository」をクリックして、リポジトリ選択画面を表示します。
-   ![image](https://github.com/user-attachments/assets/57bd668e-a11e-4ffd-a5ef-f8392a6c0071)
+GitHub で、リポジトリのメイン ページに移動します。
 
-2. 「Clone a repository from the Internet」を選択して、クローンしたいリポジトリのURLを入力します。もしくは、GitHubアカウントに接続しているリポジトリをリストから選ぶことも可能です。
-   ![image](https://github.com/user-attachments/assets/192d4149-eb87-4f80-88f4-6035060a6f3c)
+ファイルの一覧の上にある  [コード] をクリックします。
+![image](https://github.com/user-attachments/assets/3b8683b4-5193-4d7c-a400-5bc0773c1c28)
+リポジトリをクローンして GitHub Desktop で開くには、 [GitHub Desktop で開く] をクリックします。
+![image](https://github.com/user-attachments/assets/322e6dfc-2fdd-4060-8048-88613f10fa6f)
+選択] をクリックし、リポジトリをクローンするローカル ディレクトリへ移動します。
 
-3. 保存先のディレクトリを選んで「Clone」ボタンを押すと、リポジトリのクローンが始まります。
-   ![image](https://github.com/user-attachments/assets/d4fe69b6-2f01-475f-b6ae-e67cf56a9e96)
+![image](https://github.com/user-attachments/assets/a438eeb2-e161-460e-8b0d-53b3290a0071)
 
-4. クローンが完了すると、リポジトリがGitHub Desktop内で開かれます。
-   ![image](https://github.com/user-attachments/assets/6514b5d4-0475-4ee2-887d-83b0c925c36e)
-
+[複製] をクリックします。
 ## Branch（ブランチの操作）
 
 1. 現在のブランチを確認し、新しいブランチを作成するには、右上の「Current Branch」をクリックします。
